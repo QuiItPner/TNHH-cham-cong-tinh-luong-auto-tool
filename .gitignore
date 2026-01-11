@@ -1,0 +1,15 @@
+# Excel files
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.xltx
+*.xltm
+*.csv
+
+# Excel temporary files
+~$*.xls*
+~$*.xlsx*
+
+# Keep template file
+!template.xlsx
